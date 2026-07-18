@@ -1,0 +1,8 @@
+{
+  "name": "JCF Construction Profile",
+  "description": "A business profile view for JCF Construction.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
